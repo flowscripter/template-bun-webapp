@@ -1,9 +1,10 @@
 # template-bun-webapp
 
-[![version](https://img.shields.io/github/v/release/flowscripter/template-bun-webapp?sort=semver)](https://github.com/flowscripter/template-bun-webapp/releases)
-[![build](https://img.shields.io/github/actions/workflow/status/flowscripter/template-bun-webapp/release-bun-webapp.yml)](https://github.com/flowscripter/template-bun-webapp/actions/workflows/release-bun-webapp.yml)
-[![coverage](https://codecov.io/gh/flowscripter/template-bun-webapp/branch/main/graph/badge.svg?token=EMFT2938ZF)](https://codecov.io/gh/flowscripter/template-bun-webapp)
-[![license: MIT](https://img.shields.io/github/license/flowscripter/template-bun-webapp)](https://github.com/flowscripter/template-bun-webapp/blob/main/LICENSE)
+[![version](https://raw.githubusercontent.com/flowscripter/template-bun-webapp/badges/version.svg)](https://github.com/flowscripter/template-bun-webapp/releases)
+[![build](https://github.com/flowscripter/template-bun-webapp/actions/workflows/release-bun-webapp.yml/badge.svg?branch=main)](https://github.com/flowscripter/template-bun-webapp/actions/workflows/release-bun-webapp.yml)
+[![coverage](https://raw.githubusercontent.com/flowscripter/template-bun-webapp/badges/coverage.svg)](https://github.com/flowscripter/template-bun-webapp/actions/workflows/release-bun-webapp.yml?query=branch%3Amain)
+[![docs](https://raw.githubusercontent.com/flowscripter/template-bun-webapp/badges/docs.svg)](https://flowscripter.github.io/template-bun-webapp/index.html)
+[![license](https://raw.githubusercontent.com/flowscripter/template-bun-webapp/badges/license.svg)](https://github.com/flowscripter/template-bun-webapp/blob/main/LICENSE)
 
 > Project template for a webapp with Bun and Rust compiled to WASM library
 > dependencies.
