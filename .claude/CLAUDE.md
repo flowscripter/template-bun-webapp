@@ -50,3 +50,7 @@ GitHub Actions:
 - PR validation: `validate-bun-webapp-pr.yml`
 - Release builds: `release-bun-webapp.yml`
 - Daily dependency check: `check-bun-dependencies.yml`
+
+## Badges and Coverage
+
+README badges (version, coverage, docs, license) are SVGs served from this repo's orphan `badges` branch, written on each release by the shared `release-bun-webapp.yml`; build uses GitHub's workflow badge. The coverage gate uses the org default thresholds (no `with:` block in `validate-bun-webapp-pr.yml`), so keep line coverage at or above 80%.
