@@ -6,8 +6,7 @@
 [![docs](https://raw.githubusercontent.com/flowscripter/template-bun-webapp/badges/docs.svg)](https://flowscripter.github.io/template-bun-webapp/index.html)
 [![license](https://raw.githubusercontent.com/flowscripter/template-bun-webapp/badges/license.svg)](https://github.com/flowscripter/template-bun-webapp/blob/main/LICENSE)
 
-> Project template for a webapp with Bun and Rust compiled to WASM library
-> dependencies.
+> Project template for a webapp with Bun and Rust compiled to WASM library dependencies
 
 ## Hosted Webapp Demo
 
