@@ -41,11 +41,17 @@ Bundle:
 
 Format:
 
-`bunx oxfmt`
+`bun fmt`
 
-Lint:
+Format check:
 
-`bunx oxlint src/ tests/`
+`bun fmt --check`
+
+Lint (warnings fail the check):
+
+`bun lint --max-warnings=0 src/ tests/`
+
+Formatting and linting use Bun's built-in `bun fmt` and `bun lint` with their default style and rules, which need Bun 1.4.6 or newer. Lint warnings fail the check, as they do in CI.
 
 ## Functional Tests
 
