@@ -21,9 +21,14 @@ bun html/index.html
 # Bundle for production
 bun run build
 
-# Lint and format
-bunx oxlint src/ tests/
-bunx oxfmt
+# Format (auto-fixes in place)
+bun fmt
+
+# Format check
+bun fmt --check
+
+# Lint (warnings fail the check)
+bun lint --max-warnings=0 src/ tests/
 ```
 
 Functional tests use Python Behave + Selenium (geckodriver) against the bundled webapp -- see `functional_tests/README.md`.
