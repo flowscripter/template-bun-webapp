@@ -3,7 +3,6 @@ import { hello } from "../src/hello.ts";
 
 describe("Hello Tests", () => {
   test("Simple Test", async () => {
-    await hello();
-    expect(true);
+    await expect(hello()).resolves.toBeUndefined();
   });
 });
