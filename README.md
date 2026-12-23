@@ -14,6 +14,8 @@ Go to: https://flowscripter.github.io/template-bun-webapp/
 
 ## Development
 
+Requires Bun 1.4.6 or newer (`bun fmt` and `bun lint` are built in).
+
 Install dependencies:
 
 `bun install`
