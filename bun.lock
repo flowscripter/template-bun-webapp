@@ -5,7 +5,7 @@
     "": {
       "name": "@flowscripter/template-bun-webapp",
       "dependencies": {
-        "@flowscripter/template-bun-library": "1.3.36",
+        "@flowscripter/template-bun-library": "1.3.37",
         "@flowscripter/template-bun-wasm-rust-library": "1.3.56",
       },
       "devDependencies": {
@@ -17,7 +17,7 @@
     },
   },
   "packages": {
-    "@flowscripter/template-bun-library": ["@flowscripter/template-bun-library@1.3.36", "", { "peerDependencies": { "typescript": "^7.0.2" } }, "sha512-IxOEH4nvN3ogeQO/SMk2o8ebGNaIFiDdXuSlAd8wKP24iYbuWyQPRf3OLFIsTDGWllNasOatf0B0qkDIRrYEwg=="],
+    "@flowscripter/template-bun-library": ["@flowscripter/template-bun-library@1.3.37", "", { "peerDependencies": { "typescript": "^7.1.2" } }, "sha512-L65dvi3CrhA1Lg8LpbgbvxxSVAygHpxZyveU53tU4CmLS4J3CLiJG+vKDTwjiFvwhXBT+DT1O43L+vuDpynuJg=="],
 
     "@flowscripter/template-bun-wasm-rust-library": ["@flowscripter/template-bun-wasm-rust-library@1.3.56", "", { "peerDependencies": { "typescript": "^7.0.2" } }, "sha512-Omt2TT2oEF3ixhVQlT48nEsydwG/inatzu8RWSQrglXlHwRgO8ExTq2GGsmg3L7lE+fJIIfPVE7zk8wOHjueAA=="],
 
